@@ -4,7 +4,7 @@
 **colmehurze-tech/colmehurze-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-18 y.o. weeb coder who's obsessed with operating systems :)
+19 y.o. weeb coder who's obsessed with operating systems :)
 
 I occasionally post weird ways to brick your computer. Run my code at your own risk!
 
